@@ -1,0 +1,4 @@
+.vscode
+dataset/*
+!dataset/.gitkeep
+models/
